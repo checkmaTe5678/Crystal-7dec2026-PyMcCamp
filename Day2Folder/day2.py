@@ -7,8 +7,8 @@ print("hello from day2")
 for i in range (10) :
     print ("hello")
 
-for count in range (100)
-
+for count in range (100) : 
+    print ("I will not sling mud at my friends again")
 ########################################################################
 # Task 2:
 
