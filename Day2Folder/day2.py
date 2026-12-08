@@ -18,7 +18,7 @@ for count in range (100) :
 name = "Hello"
 
 for i in name : 
-    print (G ) 
+    print ("Give me a" + i  ) 
 
 
 
