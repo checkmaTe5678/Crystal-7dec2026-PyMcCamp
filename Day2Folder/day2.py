@@ -15,7 +15,7 @@ for count in range (100) :
 #def function_name
 
 ### define a variable
-name = ""
+name = "Carrie"
 
 for i in name : 
     print ("Give me a" " " + i  ) 
