@@ -11,9 +11,15 @@ for count in range (100) :
     print ("I will not sling mud at my friends again")
 ########################################################################
 # Task 2:
-def name() : 
-    str = "hello"
-fo
+###define a fucntion 
+def function_name
+
+
+### define a variable
+name = "Hello"
+
+for i in name : 
+    print ("Give me a " " " " i") 
 
 
 
