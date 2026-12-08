@@ -20,7 +20,7 @@ name = "Holly"
 for i in name : 
     print ("Give me a" " " + i  ) 
 
-print ("WHo ")
+print ("WHo is")
 
 
 
