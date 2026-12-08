@@ -5,7 +5,7 @@ print("hello from day2")
 ########################################################################
 # Task 1:
 for i in range (2) :
-    print ("hello")
+    print ("yay")
 
 for count in range (100) : 
     print ("I will not sling mud at my friends again")
