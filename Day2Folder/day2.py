@@ -12,13 +12,13 @@ for count in range (100) :
 ########################################################################
 # Task 2:
 ###define a fucntion 
-
+#def function_name
 
 ### define a variable
 name = "Hello"
 
 for i in name : 
-    print ("Give me a "  " i") 
+    print ("Give me a " ) 
 
 
 
