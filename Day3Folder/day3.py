@@ -19,7 +19,7 @@ print (title , name +  " commands the servants to " +  command)
 
 name = "Holly"
 num_pens = 10 
-print (name + "") 
+print (name + "bought" + num)  
 
 
 
