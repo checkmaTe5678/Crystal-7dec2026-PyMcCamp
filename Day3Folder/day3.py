@@ -18,6 +18,7 @@ print (title , name +  " commands the servants to " +  command)
 #print (var1 + str(var2))
 
 name = "Holly"
+num_pens = 10 
  
 
 
