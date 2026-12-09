@@ -18,6 +18,8 @@ print (title , name +  " commands the servants to " +  command)
 #print (var1 + str(var2))
 
 
+
+
 ########################################################################
 # Task 3:
 
