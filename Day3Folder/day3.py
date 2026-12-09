@@ -15,7 +15,7 @@ print (title , name +  " commands the servants to " +  command)
 # Task 2:
 var1 = "60"
 var2= 20 
-print (var1 + str(var2)
+print (var1 + str(var2))
 
 
 ########################################################################
