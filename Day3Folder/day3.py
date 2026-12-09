@@ -17,6 +17,7 @@ print (title , name +  " commands the servants to " +  command)
 #var2= 20 
 #print (var1 + str(var2))
 
+name = Holly 
 
 
 
