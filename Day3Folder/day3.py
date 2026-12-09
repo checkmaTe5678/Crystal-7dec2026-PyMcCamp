@@ -8,7 +8,7 @@ name = input("what is your name : ")
 title = input ("what is your title")
 command = input ("what is your command : ")
 
-print (name, title, "commands", cooa)
+print (name, title, "commands", command)
 
 
 ########################################################################
